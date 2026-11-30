@@ -226,7 +226,7 @@ Score each item 0 (not evidenced), 1 (partial), or 2 (verified). Do not use the 
 9. Continue to keep interest, live customer-fund custody, deposits/withdrawals, automatic collections, pooled Circle contributions and payouts disabled. Obtain Sierra Leone counsel and BSL guidance before any live-money design or pilot.
 
 **Review date:** 23 November 2026.  
-**Change summary:** Material public developments were found in the SaPS routing directive's relevance to Osusu's future integration design, Flot's published Zenith/Sky/Visa relationships, the current PYYPL availability discrepancy, and Sao's current country/licence marketing claims. No institution has been contacted; no partnership or Osusu access is confirmed.
+**Change summary:** This update adds the November 2026 PAPSS channel map; BSL 2025 FSR and NIN/SaPS implications; CMB and additional PAPSS bank leads; the Orange Money–Zenith–Paymentology card programme; Modupay's public Access Bank card/POS partnership statement; Monime as a competitor/API benchmark; Ecobank's public API/UAT portal; and revised Flot, Sao, SafulPay, QMoney and PYYPL caveats. No Osusu partnership, live API access, custody or settlement arrangement was verified.
 
 
 ## 9. Weekly landscape review — 30 November 2026
@@ -342,7 +342,8 @@ Sources:
 1. **Commerce & Mortgage Bank (SL) Plc** — strongest new savings lead because it publishes multiple savings products, business/partnership accounts and local contact channels. Current licence status, custody, group-savings structure and API remain to be confirmed.
 2. **Bloom Bank Africa (SL) Limited, GT Bank (SL) Limited, Vista Bank (SL) Limited and First Bank (SL) Limited/FBNBank** — add to the bank prospect universe because PAPSS's November 2026 PDF lists them as participants. Their limited channel status and absence of public Osusu APIs should be recorded; they are not automatically better partners.
 3. **Paymentology** — add as a card-technology lead because Orange's official site identifies it as processor for the local Orange Money/Zenith Mastercard launch.
-4. **Monime** — add to a separate competitor/benchmark watchlist, not the preferred partner list, because it self-claims BSL licensing, has public APIs and directly markets group “osusu” use cases.
+4. **Modupay** — add as a card/POS technology lead because its official LinkedIn page states it partnered with Access Bank Sierra Leone to launch POS acceptance and Gold & Platinum debit cards. The statement is provider-side confirmation; obtain the bank's confirmation and technical pack before relying on scope.
+5. **Monime** — add to a separate competitor/benchmark watchlist, not the preferred partner list, because it self-claims BSL licensing, has public APIs and directly markets group “osusu” use cases.
 
 **Unresolved claims**
 - Sao's BSL PSP claim and Sierra Leone operating entity/licence details.
@@ -374,4 +375,4 @@ Sources:
 9. Continue to keep interest, customer-fund custody, live deposits/withdrawals, automatic collections, pooled Circle contributions and payouts disabled pending legal/regulatory and partner approvals.
 
 **Review date:** 30 November 2026.  
-**Change summary:** This update adds the November 2026 PAPSS channel map; BSL 2025 FSR and NIN/SaPS implications; CMB, additional PAPSS banks, Paymentology and Monime; Ecobank's public API/UAT portal; the Orange Money–Zenith–Paymentology card programme; and revised Flot, Sao, SafulPay, QMoney and PYYPL caveats. No Osusu partnership, live API access, custody or settlement arrangement was verified.
+**Change summary:** This update adds the November 2026 PAPSS channel map; BSL 2025 FSR and NIN/SaPS implications; CMB and additional PAPSS bank leads; the Orange Money–Zenith–Paymentology card programme; Modupay's public Access Bank card/POS partnership statement; Monime as a competitor/API benchmark; Ecobank's public API/UAT portal; and revised Flot, Sao, SafulPay, QMoney and PYYPL caveats. No Osusu partnership, live API access, custody or settlement arrangement was verified.
